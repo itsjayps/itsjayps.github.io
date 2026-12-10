@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600&display=swap" rel="stylesheet">
   <!-- Raise the ?v= number whenever styles.css or script.js changes, so browsers load the new file -->
-  <link rel="stylesheet" href="styles.css?v=26">
+  <link rel="stylesheet" href="styles.css?v=28">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -36,6 +36,7 @@
       <a class="brand" href="#top"><img class="brand-badge" src="favicon.svg?v=2" alt="" width="30" height="30"><span class="brand-name">Jeremiah<span>.</span></span></a>
       <nav class="nav" aria-label="Main">
         <a href="#about">About</a>
+        <a href="#experience">Experience</a>
         <a href="#work">Work</a>
         <a href="#process">Process</a>
         <a href="#contact">Contact</a>
@@ -170,6 +171,172 @@
           <li class="tool"><span class="tool-icon tool-icon-mono" aria-hidden="true">A/B</span><span class="tool-name">Intelligems</span><span class="tool-cat">A/B testing</span></li>
           <li class="tool"><span class="tool-icon tool-icon-mono" aria-hidden="true">PSI</span><span class="tool-name">PageSpeed Insights</span><span class="tool-cat">Site speed</span></li>
         </ul>
+      </div>
+    </section>
+
+    <!--
+      EDIT: Experience / proof section. Numbers come from Shopify Analytics (human sessions only).
+      Brands are described by category on purpose (client confidentiality): don't add store names, links or screenshots.
+      Update the "Running" rows in the test log when each A/B test is read.
+    -->
+    <section class="section" id="experience">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="label">Experience</p>
+          <h2>Proof in <span class="glow">numbers</span></h2>
+        </div>
+
+        <div class="role reveal">
+          <div>
+            <h3>Growth Engineer, E-commerce</h3>
+            <p class="role-where">In-house for a US DTC group · 5 Shopify brands · 2026 – present</p>
+          </div>
+          <ul class="role-brands" aria-label="Brand categories">
+            <li>Footwear</li>
+            <li>Kids’ footwear</li>
+            <li>Drinkware</li>
+            <li>+2 more</li>
+          </ul>
+          <p class="role-copy">I own the storefront side of the funnel: theme code, CRO tests, sale launches, QA, and the weekly numbers. Every change is built on a duplicate theme, logged, and checked on the live store.</p>
+        </div>
+
+        <ul class="stats reveal">
+          <li>
+            <span class="stat-value">9.5% <span aria-hidden="true">→</span><span class="visually-hidden">to</span> 17.3%</span>
+            <span class="stat-label">Mobile add-to-cart rate after my product-page test</span>
+          </li>
+          <li>
+            <span class="stat-value">51% <span aria-hidden="true">→</span><span class="visually-hidden">to</span> 56%</span>
+            <span class="stat-label">Orders with 2+ pairs after my cart upsell line</span>
+          </li>
+          <li>
+            <span class="stat-value">5.49%</span>
+            <span class="stat-label">Conversion rate on Black Friday, across 5,600+ sessions</span>
+          </li>
+          <li>
+            <span class="stat-value">4</span>
+            <span class="stat-label">A/B tests live at once, on a split I built into the theme</span>
+          </li>
+        </ul>
+
+        <div class="work-grid cases">
+          <article class="project reveal">
+            <div class="case-figure" aria-hidden="true">
+              <span class="case-figure-value">9.5% → 17.3%</span>
+              <span class="case-figure-label">Mobile add to cart</span>
+            </div>
+            <div class="project-meta">
+              <h3>Mobile product page</h3>
+              <p class="project-type">CRO test · Drinkware</p>
+            </div>
+            <p>76% of traffic was on phones, but the title broke over two lines and the price sat below the fold. I fixed the title, moved the price up, and put it on the sticky add-to-cart button.</p>
+            <dl class="case-result">
+              <div><dt>Result</dt><dd>Mobile add to cart rose from 9.5% to 17.3% over an 11-day read. Kept.</dd></div>
+              <div><dt>Store today</dt><dd>3.87% conversion on 2,000+ weekly sessions, up from 2.04% at launch.</dd></div>
+            </dl>
+            <ul class="project-tags">
+              <li>Liquid</li>
+              <li>Mobile UX</li>
+            </ul>
+          </article>
+
+          <article class="project reveal">
+            <div class="case-figure" aria-hidden="true">
+              <span class="case-figure-value">51% → 56%</span>
+              <span class="case-figure-label">Orders with 2+ pairs</span>
+            </div>
+            <div class="project-meta">
+              <h3>Cart upsell</h3>
+              <p class="project-type">AOV test · Footwear</p>
+            </div>
+            <p>The biggest lever was pairs per order. I added an “add 1 more pair” line in the cart, launched it mid-sale on Cyber Monday, and read it hour by hour against the day before.</p>
+            <dl class="case-result">
+              <div><dt>Result</dt><dd>Orders with 2+ pairs went from 51.2% to 56.5%, and held at 55.8% the next day. Revenue per session +24% on launch day.</dd></div>
+              <div><dt>Honest read</dt><dd>3+ pair orders dipped, so I followed it with a proper A/B test on the wording.</dd></div>
+            </dl>
+            <ul class="project-tags">
+              <li>Cart</li>
+              <li>AOV</li>
+              <li>15K+ sessions / week</li>
+            </ul>
+          </article>
+
+          <article class="project reveal">
+            <div class="case-figure" aria-hidden="true">
+              <span class="case-figure-value">6 phases · 5 stores</span>
+              <span class="case-figure-label">Black Friday to New Year</span>
+            </div>
+            <div class="project-meta">
+              <h3>Black Friday to Holiday</h3>
+              <p class="project-type">Sale launch · 5 stores</p>
+            </div>
+            <p>Six sale phases (Pre-BF, Black Friday, Cyber Monday, Cyber Week, Holiday, New Year) on five stores. I built a timed engine in the theme that switches prices, bars, and banners on the clock, with scheduled theme rollouts as the backup.</p>
+            <dl class="case-result">
+              <div><dt>Result</dt><dd>Every switch landed on time. Black Friday week, conversion went from 2.07% to 3.37% on the largest store and from 2.09% to 3.63% on another.</dd></div>
+            </dl>
+            <ul class="project-tags">
+              <li>Promo engine</li>
+              <li>Theme rollouts</li>
+              <li>QA</li>
+            </ul>
+          </article>
+
+          <article class="project reveal">
+            <div class="case-figure" aria-hidden="true">
+              <span class="case-figure-value">50 / 50</span>
+              <span class="case-figure-label">Split built into the theme</span>
+            </div>
+            <div class="project-meta">
+              <h3>In-theme A/B testing</h3>
+              <p class="project-type">Test framework</p>
+            </div>
+            <p>No budget for a testing app, so I built the split into the theme: a 50/50 cookie per visitor, with the variant saved on the cart so every order is tagged. I read results from order exports with significance checks.</p>
+            <dl class="case-result">
+              <div><dt>Result</dt><dd>4 tests live across 4 brands at once, at no app cost.</dd></div>
+            </dl>
+            <ul class="project-tags">
+              <li>JavaScript</li>
+              <li>Cart attributes</li>
+              <li>Experiment design</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="test-log reveal">
+          <h3>Test log</h3>
+          <p class="test-log-note">Wins, losses, and tests still running. I call a result only when the numbers support it.</p>
+          <div class="table-scroll" tabindex="0" role="region" aria-label="Test log">
+            <table>
+              <thead>
+                <tr><th scope="col">Test</th><th scope="col">Brand</th><th scope="col">Metric</th><th scope="col">Result</th><th scope="col">Decision</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Title on one line, price up, price on sticky button</td><td>Drinkware</td><td>Mobile add to cart</td><td>9.5% → 17.3%</td><td><span class="pill pill-win">Kept</span></td></tr>
+                <tr><td>“Add 1 more pair” cart line</td><td>Footwear</td><td>Orders with 2+ pairs</td><td>51.2% → 56.5%</td><td><span class="pill pill-win">Kept</span></td></tr>
+                <tr><td>Add to cart on the first phone screen</td><td>Drinkware</td><td>Mobile add to cart</td><td>10.7% → 9.9%, no lift</td><td><span class="pill">Replaced</span></td></tr>
+                <tr><td>Free shipping framed as a saving (A/B)</td><td>Footwear</td><td>2+ pairs, AOV</td><td>B ahead, 46% vs 41%</td><td><span class="pill pill-run">Running</span></td></tr>
+                <tr><td>“Buy 2” bundle preselected (A/B)</td><td>Drinkware, kids’ footwear</td><td>AOV, units per order</td><td>Collecting data</td><td><span class="pill pill-run">Running</span></td></tr>
+                <tr><td>Multi-pack preselected (A/B)</td><td>Fourth brand</td><td>AOV</td><td>Collecting data</td><td><span class="pill pill-run">Running</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <dl class="facts ops reveal">
+          <div>
+            <dt>QA</dt>
+            <dd>255 logged site checks across 5 stores</dd>
+          </div>
+          <div>
+            <dt>Issues</dt>
+            <dd>96 issues logged and tracked to a decision</dd>
+          </div>
+          <div>
+            <dt>Reporting</dt>
+            <dd>Weekly funnel report per brand, humans only</dd>
+          </div>
+        </dl>
+        <p class="source-note">Source: Shopify Analytics, bot sessions excluded. Brand names and revenue are left out for client confidentiality.</p>
       </div>
     </section>
 
